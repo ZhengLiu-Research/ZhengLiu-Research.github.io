@@ -1,6 +1,16 @@
-{{ reference }}
-{% if entry.url %}
-  <span class="ml-2">
-    <a href="{{ entry.url }}" target="_blank" rel="noopener">[Google Patents]</a>
-  </span>
+{% if entry.application_url %}
+  <div id="{{ entry.key }}">
+    <em>{{ entry.title }}</em><br>
+    {% for inventor in entry.author_array %}{{ inventor.first }} {{ inventor.last }}{% unless forloop.last %}, {% endunless %}{% endfor %}<br>
+    U.S. Patent {{ entry.number }}, issued {{ entry.month | capitalize }} {{ entry.day }}, {{ entry.year }}.
+    <a href="{{ entry.url }}" target="_blank" rel="noopener">Granted patent on Google Patents</a> ·
+    <a href="{{ entry.application_url }}" target="_blank" rel="noopener">Published application on Google Patents</a>
+  </div>
+{% else %}
+  {{ reference }}
+  {% if entry.url %}
+    <span class="ml-2">
+      <a href="{{ entry.url }}" target="_blank" rel="noopener">[Google Patents]</a>
+    </span>
+  {% endif %}
 {% endif %}

@@ -1,12 +1,16 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
-description: teaching materials
-nav: false
-nav_order: 6
+title: Teaching
+description: University of Wisconsin–Madison
+nav: true
+nav_order: 5
 ---
 
+## ECE 547 — Advanced Communications Circuit Design
 
+Spring 2027
 
-For now, this page is assumed to be a static description of your courses. You can convert it to a collection similar to `_projects/` so that you can have a dedicated page for each course.
+## ECE 342 — Electronic Circuits II
+
+Spring 2026 and Fall 2026
